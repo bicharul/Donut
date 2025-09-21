@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorGlaze Donuts - Design Your Dream Donut</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #FF9A8B 0%, #FF6A88 55%, #FF99AC 100%);
+        }
+        
+        .text-gradient {
+            background: linear-gradient(90deg, #FF006E, #8338EC, #3A86FF);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .donut-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .color-splash {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(40px);
+            opacity: 0.7;
+            z-index: -1;
+        }
+        
+        .cta-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 0, 110, 0.4);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 0, 110, 0.6);
+        }
+        
+        .feature-card {
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Color Splash Background Elements -->
+    <div class="color-splash w-64 h-64 bg-pink-400 top-10 left-10"></div>
+    <div class="color-splash w-48 h-48 bg-purple-400 top-1/3 right-20"></div>
+    <div class="color-splash w-56 h-56 bg-blue-400 bottom-20 left-1/4"></div>
+    
+    <!-- Navigation -->
+    <nav class="relative z-10 py-5 px-6 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <div class="w-10 h-10 rounded-full bg-gradient-to-r from-pink-500 to-purple-600 flex items-center justify-center">
+                <i class="fas fa-donut-bite text-white text-xl"></i>
+            </div>
+            <span class="font-bold text-xl text-gray-800">ColorGlaze</span>
+        </div>
+        <div class="hidden md:flex space-x-8">
+            <a href="#" class="text-gray-700 hover:text-pink-600 font-medium transition">How It Works</a>
+            <a href="#" class="text-gray-700 hover:text-pink-600 font-medium transition">Flavors</a>
+            <a href="#" class="text-gray-700 hover:text-pink-600 font-medium transition">Locations</a>
+            <a href="#" class="text-gray-700 hover:text-pink-600 font-medium transition">Gift Cards</a>
+        </div>
+        <button class="text-gray-700 hover:text-pink-600">
+            <i class="fas fa-shopping-cart text-xl"></i>
+        </button>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="relative py-16 md:py-24 px-6 overflow-hidden">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                    Your Imagination, <span class="text-gradient">Our Canvas</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-700 mb-8 max-w-lg">
+                    Design donuts in every color imaginable with our revolutionary glaze technology. 
+                    Your taste buds will thank you, your followers will envy you.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="cta-button bg-gradient-to-r from-pink-500 to-purple-600 text-white font-bold py-4 px-8 rounded-full text-lg">
+                        Design Your Donut Now!
+                    </button>
+                    <button class="border-2 border-pink-500 text-pink-600 font-bold py-4 px-8 rounded-full text-lg hover:bg-pink-50 transition">
+                        <i class="fas fa-play-circle mr-2"></i> Watch Demo
+                    </button>
+                </div>
+                <div class="mt-8 flex items-center space-x-6">
+                    <div class="flex -space-x-2">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="User">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="User">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="User">
+                        <div class="w-10 h-10 rounded-full border-2 border-white bg-gray-200 flex items-center justify-center text-xs font-bold">+2k</div>
+                    </div>
+                    <p class="text-gray-600"><span class="font-bold">2,481</span> donuts designed today</p>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="donut-float">
+                    <img src="https://images.unsplash.com/photo-1563907837964-7a4f1e4a7a8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Colorful Donuts" class="rounded-2xl shadow-2xl">
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-yellow-400 text-gray-900 font-bold py-3 px-6 rounded-full shadow-lg">
+                    <i class="fas fa-palette mr-2"></i> Infinite Colors
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- How It Works -->
+    <section class="py-16 px-6 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Your Donut, Your Rules</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Creating your masterpiece is as easy as 1, 2, 3</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="w-16 h-16 bg-pink-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-donut-bite text-pink-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Choose Your Base</h3>
+                    <p class="text-gray-600">Start with our signature fluffy donut in classic, glazed, or chocolate varieties</p>
+                </div>
+                
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-palette text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Pick Your Color</h3>
+                    <p class="text-gray-600">Use our interactive color wheel to select any shade imaginable for your glaze</p>
+                </div>
+                
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-magic text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Add Toppings</h3>
+                    <p class="text-gray-600">Finish with sprinkles, drizzles, or edible glitter for that perfect touch</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="cta-button bg-gradient-to-r from-pink-500 to-purple-600 text-white font-bold py-4 px-8 rounded-full text-lg">
+                    Design Your Donut Now!
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Color Showcase -->
+    <section class="py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">A Rainbow of Possibilities</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">From pastel dreams to vibrant explosions - your color, your creation</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="relative group">
+                    <img src="https://images.unsplash.com/photo-1563907837964-7a4f1e4a7a8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pink Donut" class="rounded-xl shadow-lg w-full h-48 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+                        <p class="text-white font-bold">Sunset Pink</p>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea8045?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Blue Donut" class="rounded-xl shadow-lg w-full h-48 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+                        <p class="text-white font-bold">Ocean Blue</p>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea8045?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Green Donut" class="rounded-xl shadow-lg w-full h-48 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+                        <p class="text-white font-bold">Mint Green</p>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea8045?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Purple Donut" class="rounded-xl shadow-lg w-full h-48 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+                        <p class="text-white font-bold">Lavender Dream</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials -->
+    <section class="py-16 px-6 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Donut Lovers Agree</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">See what our customers are creating and sharing</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Jessica Miller</h4>
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"I created donuts to match my wedding colors! The customization tool is so easy to use and the donuts tasted amazing. My guests were blown away!"</p>
+                    <div class="flex space-x-2">
+                        <img src="https://images.unsplash.com/photo-1563907837964-7a4f1e4a7a8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Donut" class="w-16 h-16 rounded-lg object-cover">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea8045?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Donut" class="w-16 h-16 rounded-lg object-cover">
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Marcus Johnson</h4>
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"As a food blogger, I'm always looking for unique content. ColorGlaze donuts are perfect for my Instagram! The color options are endless and they taste incredible."</p>
+                    <div class="flex space-x-2">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea8045?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Donut" class="w-16 h-16 rounded-lg object-cover">
+                        <img src="https://images.unsplash.com/photo-1563907837964-7a4f1e4a7a8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Donut" class="w-16 h-16 rounded-lg object-cover">
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Sophia Chen</h4>
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"My kids had so much fun designing their own donuts for their birthday party. It was the highlight of the celebration! Will definitely order again."</p>
+                    <div class="flex space-x-2">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea8045?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Donut" class="w-16 h-16 rounded-lg object-cover">
+                        <img src="https://images.unsplash.com/photo-1563907837964-7a4f1e4a7a8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Donut" class="w-16 h-16 rounded-lg object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Final CTA -->
+    <section class="py-16 px-6 gradient-bg">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Ready to Create Your Masterpiece?</h2>
+            <p class="text-white text-lg mb-8 max-w-2xl mx-auto">Join thousands of donut lovers who are designing, sharing, and enjoying their custom creations</p>
+            <button class="cta-button bg-white text-pink-600 font-bold py-4 px-8 rounded-full text-lg hover:bg-gray-100">
+                Design Your Donut Now!
+            </button>
+            <p class="text-white/80 mt-4">First-time customers get 15% off with code <span class="font-bold">COLOR15</span></p>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="py-12 px-6 bg-gray-900 text-gray-400">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-8">
+            <div>
+                <div class="flex items-center space-x-2 mb-4">
+                    <div class="w-8 h-8 rounded-full bg-gradient-to-r from-pink-500 to-purple-600 flex items-center justify-center">
+                        <i class="fas fa-donut-bite text-white"></i>
+                    </div>
+                    <span class="font-bold text-white text-lg">ColorGlaze</span>
+                </div>
+                <p class="mb-4">Creating edible art since 2023</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram text-xl"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook text-xl"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-twitter text-xl"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-tiktok text-xl"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="font-bold text-white mb-4">Products</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white transition">Custom Donuts</a></li>
+                    <li><a href="#" class="hover:text-white transition">Party Packs</a></li>
+                    <li><a href="#" class="hover:text-white transition">Corporate Gifts</a></li>
+                    <li><a href="#" class="hover:text-white transition">Subscription</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="font-bold text-white mb-4">Company</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white transition">About Us</a></li>
+                    <li><a href="#" class="hover:text-white transition">Locations</a></li>
+                    <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                    <li><a href="#" class="hover:text-white transition">Press</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="font-bold text-white mb-4">Support</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+                    <li><a href="#" class="hover:text-white transition">Shipping</a></li>
+                    <li><a href="#" class="hover:text-white transition">Returns</a></li>
+                    <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="max-w-6xl mx-auto mt-12 pt-8 border-t border-gray-800 text-center text-sm">
+            <p>© 2023 ColorGlaze Donuts. All rights reserved. | <a href="#" class="hover:text-white transition">Privacy Policy</a> | <a href="#" class="hover:text-white transition">Terms of Service</a></p>
+        </div>
+    </footer>
+    
+    <script>
+        // Simple animation for the donut float
+        document.addEventListener('DOMContentLoaded', function() {
+            const donut = document.querySelector('.donut-float');
+            if (donut) {
+                donut.style.animation = 'float 3s ease-in-out infinite';
+            }
+        });
+    </script>
+</body>
+</html>
